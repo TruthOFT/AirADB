@@ -1,0 +1,7 @@
+# 防止 Neovim 等宿主终端注入的 MinGW CC/CXX（如 tree-sitter-g++.cmd）
+# 干扰 MSVC 目标下 vswhom-sys 等 C/C++ 依赖的编译与链接
+[env]
+CC = { value = "", force = true }
+CXX = { value = "", force = true }
+CC_x86_64_pc_windows_msvc = { value = "", force = true }
+CXX_x86_64_pc_windows_msvc = { value = "", force = true }

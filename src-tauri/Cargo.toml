@@ -1,0 +1,34 @@
+[package]
+name = "airadb-tauri"
+version = "0.1.0"
+description = "AirADB - Wireless ADB, Interactive Terminal & File Transfer"
+authors = ["Haze"]
+edition = "2024"
+
+[lib]
+name = "airadb_tauri_lib"
+crate-type = ["rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+portable-pty = "0.9"
+tokio = { version = "1", features = ["sync", "time"] }
+
+[profile.dev]
+# 保留默认增量编译，同时仅保留行号调试信息大幅减小 .pdb 与符号体积
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+# 第三方依赖不生成调试符号，可明显缩小 deps/ 目录并加快链接速度
+debug = 0
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 1
+opt-level = "z"

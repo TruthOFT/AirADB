@@ -6,6 +6,16 @@ AirADB 把 ADB 和 scrcpy 放在同一个桌面界面里。选中一台手机后
 
 ![Windows x64](https://img.shields.io/badge/Windows-x64-0078D4) ![Tauri 2](https://img.shields.io/badge/Tauri-2-24C8DB) ![Vue 3](https://img.shields.io/badge/Vue-3-42B883) ![Rust](https://img.shields.io/badge/Rust-2024-CE422B)
 
+## 应用截图
+
+![AirADB 设备管理页，展示设备状态、硬件信息和无线配对入口](docs/screenshots/devices.jpg)
+
+| 投屏控制与录屏设置 | 深色主题与动态取色 |
+| :---: | :---: |
+| ![投屏参数、按键模拟与录屏选项](docs/screenshots/mirror.jpg) | ![深色模式下的主题与动态取色面板](docs/screenshots/theme.jpg) |
+
+*截图中的设备标识和网络地址已替换为示例值。*
+
 ## 功能
 
 | 页面 | 可以做什么 |
